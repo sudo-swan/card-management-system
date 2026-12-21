@@ -1,6 +1,6 @@
 # 💳 카드 결제 관리 시스템
 
-KB IT's Your Life 7기 DB 모델링 + JDBC 프로젝트
+KB IT's Your Life 7기 DB 모델링 + JDBC 프로젝트 · 4인 팀 · 2026.05 ~ 2026.06
 
 ---
 
@@ -52,9 +52,11 @@ git clone https://github.com/Sangwoo421/Card-management-system.git
 ```
 
 ### 2. DB 세팅
-MySQL Workbench에서 `ddl.sql` 실행
+MySQL Workbench에서 [`ddl.sql`](ddl.sql) 실행
 
-### 3. application.properties 수정
+### 3. DB 접속 정보 입력
+`src/main/resources/application.properties.example`을 같은 폴더에 `application.properties`로 복사하고 비밀번호를 입력
+
 ```properties
 driver=com.mysql.cj.jdbc.Driver
 url=jdbc:mysql://127.0.0.1:3306/card_management_system
