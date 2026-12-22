@@ -195,6 +195,11 @@ public class CustomerView {
                 return;
             }
 
+            if (!"없음".equals(((CustomerDaoImpl) customerDao).getCardNumbers(customerNo))) {
+                System.out.println("[오류] 보유 카드가 있는 고객은 삭제할 수 없습니다.");
+                return;
+            }
+
             System.out.println("[경고] 고객번호 " + customerNo + " | " + customer.getName() + " 을 삭제합니다.");
             System.out.print("정말 삭제하시겠습니까? (Y/N): ");
             String confirm = sc.nextLine();
