@@ -48,7 +48,7 @@ KB IT's Your Life 7기 DB 모델링 + JDBC 프로젝트 · 4인 팀 · 2026.05 ~
 
 ### 1. 레포지토리 클론
 ```bash
-git clone https://github.com/Sangwoo421/Card-management-system.git
+git clone https://github.com/sudo-swan/card-management-system.git
 ```
 
 ### 2. DB 세팅
